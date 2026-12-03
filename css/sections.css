@@ -216,6 +216,48 @@
   background-color: var(--white);
 }
 
+.software-section {
+  padding: 45px 0;
+  background-color: var(--white);
+}
+
+.software-section .section-header {
+  margin-bottom: 32px;
+}
+
+.software-section .section-header h2 {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.software-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 28px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.software-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.software-item img {
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+}
+
+.software-item figcaption {
+  color: var(--dark-color);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
 .projects-container {
   position: relative;
 }
